@@ -12,7 +12,7 @@ class Day{
 let calendarDays = [];
 
 document.addEventListener('DOMContentLoaded', function () {
-    const today = 25;//new Date().getDate();
+    const today = new Date().getDate();
     const currentMonth = new Date().getMonth();
     const DECEMBER = 11;
     const calendar = document.querySelector('.calendar-grid');
