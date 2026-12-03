@@ -12,7 +12,7 @@ class Day{
 let calendarDays = [];
 
 document.addEventListener('DOMContentLoaded', function () {
-    const today = new Date().getDate();
+    const today = 25;//new Date().getDate();
     const currentMonth = new Date().getMonth();
     const DECEMBER = 11;
     const calendar = document.querySelector('.calendar-grid');
@@ -141,46 +141,46 @@ const dayData = [
         source : 'HhkOePktMSQ'
     },
     {day : "4",
-        title : "Las minitas",
-        description : "Fotiki amb les panas i temazooo per acompanyar. GAAASSS que ja es dijoousss :)",
+        title : "Que ja es divendreees!",
+        description : "Ho hem aconseguiiit! Una setmana més es una setmana meenys! Tremendo beso pasional, en un context una mica rarete pero que va molar igual! Quan et vegi et fare un petonas aixi! Adeuadeeu",
         image : "./images/fotodia4.jpeg",
         source : 'vz_vU53JvvI'
     },
     {day : "5",
-        title : "Nerviiitsss??!??!",
-        description : "Tornem al Nadal i recuperem una mica la vibra perque s'acosten uns dies... BOOOOOOFFF!!!! Fotliii dur al divendres que ja ho teniim",
+        title : "Tremendo finde llarg",
+        description : "Temon per començar aquest pont! Tant de bo puguem escoltar-lo conduint per vice city aviat jejejej",
         image : "./images/fotodia5.jpeg",
-        source : '4EvZOXEoJ84'
+        source : 'xJgeqSUdEkg'
     },
     {day : "6",
-        title : "LET'S GOOOO!",
-        description : "Are we nervous honey? On our way to fucking London!!!! LOVE YOUUUU",
+        title : "Once upon a time...",
+        description : "we were in London! What a trip, miss those day so much, I'm thrilled to share more experiences with you, and they'll sure be coming soon...",
         image : "./images/fotodia6.jpeg",
         source : 'XqLTe8h0-jo'
     },
     {day : "7",
-        title : "Here we are TOOOMAA",
-        description : "Let's speak English for our time here jeje, I LOVE when you sing this song, can i get a taste? Also, AMAZING night yesterday thanks a lot for everything <3",
+        title : "La Travessa",
+        description : "Locurilla de caminada que va ser això... Roques, prats, mar, crancs, un vell que casi ens pela... Ho tornaria a repetir 1000000 cops mes. La cançó potser et sona...",
         image : "./images/fotodia7.jpeg",
-        source : 'gset79KMmt0'
+        source : 'RQnM1yL3fn8'
     },
     {day : "8",
-        title : "Surprise surpriseeee",
-        description : "To celebrate one of the best surprises I've ever recieved! What a concert jeje. Hope you enjoy whatever we are doing today, it's not gonna be as amazing as the picture but we will be fine, I promise :P",
+        title : "Remember...",
+        description : "Per la cara pero en quin moment teniem les plantes tant verdes??? I perque no estem escoltant mes tremenda barbaritat de cancó?",
         image : "./images/fotodia8.jpeg",
-        source : 'G5YwhjCywvw'
+        source : 'Hl5_Lc6b3AU'
     },
     {day : "9",
-        title : "CYA Soon London :/",
-        description : "Back to reality... but hey, we have Christmas to look forward to! Let's enjoy this freakin bangeeer",
+        title : "Posats a pensar en l'alfàbrega",
+        description : "Quin tros de festa major... Espero que pugui viure'n moltisimes mes amb tu i la colla, aquest poble te alguna coseta especial...",
         image : "./images/fotodia9.jpeg",
-        source : 'yqrAPOZxgzU',
+        source : 'lXzVRAulB7Y',
     },
     {day : "10",
         title : "MA TA TE IU",
-        description : "Tornem a la rutina :( estic segur que ha set un viatge increïble i amb ganes del seguent jaaaaa... La cançó no te res a veure pero m'encanta i espero que t'animi la rutina",
+        description : "Em sap greu repetir pero no podia no posar aquesta foto jajajajajaj i la música, bueno, no cal dir res, enjoooooy",
         image : "./images/fotodia10.jpeg",
-        source : 'zOdKS_ayMyM'
+        source : 'R_0I9ZVWv6U'
     },
     {day : "11",
         title : "Oleee la mamii",
