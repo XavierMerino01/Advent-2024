@@ -27,14 +27,24 @@
     <div id="present-page" style="display: none;">
         <img class="day-image" src="" alt="">
         <div class="day-info">
-            <h2 id="day-title">Regal X del dia X</h2>
+            <div class="day-heading">
+                <h2 id="day-title">Regal X del dia X</h2>
+                <button class="christmas-but" id="back-button">Tornar</button>
+            </div>
             <p id="day-text">Avui et presento el regal javjh aijasd kask djfd e duia uafd du isuuu vianj, asudfus asd du,s lreom ipsum al re uaewa.</p>
-            <div id="youtube-player" style="margin-top: 20px;"></div>
+            <div class="youtube-player-container">
+                <iframe
+                    id="youtube-player"
+                    src="about:blank"
+                    title="YouTube video player"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin"
+                    allowfullscreen>
+                </iframe>
+            </div>
         </div>
-        <button class="christmas-but" id="back-button">Tornar</button>
     </div>
 
-    <script src="https://www.youtube.com/iframe_api"></script>
-    <script src = javascript.js></script>
+    <script src="javascript.js"></script>
 </body>
 </html>

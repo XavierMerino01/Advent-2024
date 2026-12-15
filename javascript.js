@@ -64,27 +64,11 @@ document.addEventListener('DOMContentLoaded', function () {
     })
 });
 
-let ytPlayer;
-
-function onYouTubeIframeAPIReady() {
-    ytPlayer = new YT.Player('youtube-player', {
-        height: '315', // Height of the player
-        width: '560',  // Width of the player
-        videoId: 'QJ5DOWPGxwg', // YouTube video ID
-        playerVars: {
-            autoplay: 0, // Do not autoplay when loaded
-            controls: 1, // Show playback controls
-            modestbranding: 1, // Minimal YouTube branding
-        }
-    });
-}
-
 function changeVideo(newVideoId) {
-    if (ytPlayer && typeof ytPlayer.loadVideoById === 'function') {
-        ytPlayer.loadVideoById(newVideoId);
-    } else {
-        console.error("Player is not initialized or not ready yet.");
-    }
+    const player = document.querySelector('#youtube-player');
+    player.src = newVideoId
+        ? `https://www.youtube.com/embed/${encodeURIComponent(newVideoId)}?controls=1&modestbranding=1&playsinline=1`
+        : 'about:blank';
 }
 
 function openDay(day) {
@@ -103,7 +87,7 @@ function accessDay(dayObject){
     const presentDiv = document.querySelector('#present-page');
 
     calendarDiv.style.display = "none";
-    presentDiv.style.display = "flex";
+    presentDiv.style.display = "grid";
 
     const dayImage = document.querySelector('.day-image');
     dayImage.src = dayObject.image;
@@ -207,16 +191,16 @@ const dayData = [
         source : '8P09rxVaQAM'
     },
     {day : "15",
-        title : "El Mago Flop",
-        description : "He decidit que aquesta setmana tocarà una foto familiar diferent cada diaaa. (Són les que he pogut trobar a la galeria) Molts ànimsss que ja queda pooooc de calendari!",
+        title : "MEU BITXITUU",
+        description : "Quin tros de cuquet deu meu! Com t'estimo jo? Tornem amb forces al calendari que ja estem a mig camí! Anims que som dimarts i ja comença a veures el final de la setmana a l'horitzó! (una mica llunya pero es veu jeje)",
         image : "./images/fotodia15.jpeg",
-        source : 'Z5joBD-Ade8'
+        source : 'tVcltkn3HI'
     },
     {day : "16",
-        title : "¿¿¿¿¿?????",
-        description : "M'expliques com es pot ser tant bonica siusplau? Whatsapp al 618480816, gràcies. Fotiki amb el patron i tema que crec que et recordara a ell jeje",
+        title : "La Familia",
+        description : "Una fotiki amb els de casa, aquest nadal serà un xic diferent sense el Victor pero estic segur que ens ho pasarem de P*** mare! SOoomhi que ja queda menys!",
         image : "./images/fotodia16.jpeg",
-        source : '7hx4gdlfamo'
+        source : 'tVcltkn3HI'
     },
     {day : "17",
         title : "La Patrona",
